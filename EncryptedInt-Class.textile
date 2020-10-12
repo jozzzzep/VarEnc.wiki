@@ -2,6 +2,8 @@ A class for storing an int while efficiently keeping it encrypted in the memory.
 In the memory it is saved as a float that is affected by random values. { encryptionValue1 & encryptionValue2 }
 It is recommended to reset them everytime the program starts.
 
+"TUTORIAL":https://github.com/JosepeDev/SimpleEncryptionTools/wiki/Examples-&-Tutorial
+
 Properties:
 * Value - Returns the decrypted value of the stored int. It'll work exactly as an int.
 
