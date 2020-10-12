@@ -2,7 +2,7 @@
 
 Lets say you want to create variable for a score inside a video game.
 With a simple program like CheatEngine and many more, anyone can edit the value of this variable.
-This is when you want to use the EncryptedInt class. Make sure you also import the "EncryptionTools".
+This is when you want to use the EncryptedInt class. Make sure you also import the "EncryptionTools" class.
 * Example of normal int
 ```
 // Creating
