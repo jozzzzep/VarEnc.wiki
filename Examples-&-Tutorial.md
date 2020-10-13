@@ -1,3 +1,20 @@
+## Setup
+Make sure you have these classes:
+* EncryptionTools - Not a class you should use. But it is a requirement to have it if you want to use the Encrypted Integers.
+* EncryptedIntegers - Some classes depend on it.
+
+## Which class to use?
+These are all the Encrypted Integer classes:
+* EncryptedInt - The classic EncryptedInt class. Simple and most recommended.
+
+* EncryptedInteger<> - A generic EncryptedInt class that can store all type of integers (sbyte, short, int, long)
+
+* EncryptedInt08 - A class inherited from the generic EncryptedInteger class, ready for storing an 8-bit integer (sbyte).
+* EncryptedInt16 - A class inherited from the generic EncryptedInteger class, ready for storing a 16-bit integer (short).
+* EncryptedInt32 - A class inherited from the generic EncryptedInteger class, ready for storing a 32-bit integer (int).
+* EncryptedInt64 - A class inherited from the generic EncryptedInteger class, ready for storing a 64-bit integer (long).
+
+
 ## Encrypted Int class
 
 Lets say you want to create variable for a score inside a video game.
