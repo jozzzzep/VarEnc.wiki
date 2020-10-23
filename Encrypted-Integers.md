@@ -1,11 +1,11 @@
-# Encrypted Integer classes
-A groupe of classes for storing an integer while efficiently keeping it encrypted in the memory.
+# Encrypted Integer class family
+A group of classes for storing an integer while efficiently keeping it encrypted in the memory.
 In the memory it is saved as a floating-point number that is affected by random values. { encryptionKey1 & encryptionKey2 }
 You can also reset the key's value with a method.
 
 [TUTORIAL](https://github.com/JosepeDev/SimpleEncryptionTools/wiki/Examples-&-Tutorial)
 
-# All the Encrypted Int classes have:
+# All the Encrypted Integer classes have:
 
 Properties:
 * Value - Returns the decrypted value of the stored int. It'll work exactly as an int.
