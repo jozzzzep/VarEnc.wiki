@@ -1,4 +1,4 @@
-Not a class you should use. But it is a requirement to have it if you want to use the EncryptedInt class.
+Not a class you should use. But it is a requirement to have it if you want to use one of the Encrypted Integer classes. 
 Just copy it with EncryptedInt and forget about it. This is just a static class the EncryptedInt class uses to get a random float.
 
 "TUTORIAL":https://github.com/JosepeDev/SimpleEncryptionTools/wiki/Examples-&-Tutorial
