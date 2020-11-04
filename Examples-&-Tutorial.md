@@ -24,7 +24,7 @@ score = 13;
 // Changing
 score += 1;
 ```
-* Example of eint:
+* Example of eint (Encrypted Int):
 ```
 // Creating
 eint score;
