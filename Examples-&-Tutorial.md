@@ -3,7 +3,43 @@ Make sure you have these classes:
 * EncryptionTools - Not a class you should use. But it is a requirement to have it if you want to use the Encrypted Integers.
 * EncryptedIntegers - Some classes depend on it.
 
-## Which class to use?
+## eint/elong Structure
+
+Lets say you want to create variable for a score inside a video game.
+With a simple program like CheatEngine and many more, anyone can edit the value of this variable.
+This is when you want to use the eint struct. Make sure you also import the "EncryptionTools" class.
+You also have another variation of this struct called "elong", it's the same thing but for storing a 64-bit integer.
+
+* Example of normal int
+```
+// Creating
+int score;
+
+// Creating and assigning
+int score = 6;
+
+// Assigning
+score = 13;
+
+// Changing
+score += 1;
+```
+* Example of eint:
+```
+// Creating
+eint score;
+
+// Creating and assigning
+eint score = 6;
+
+// Assigning
+score = 13;
+
+// Changing
+score += 1;
+```
+
+## If you want to use it as a class, which class to use?
 These are all the Encrypted Integer classes:
 * EncryptedInt - The classic EncryptedInt class. Simple and most recommended.
 
@@ -13,7 +49,6 @@ These are all the Encrypted Integer classes:
 * EncryptedInt16 - A class inherited from the generic EncryptedInteger class, ready for storing a 16-bit integer (short).
 * EncryptedInt32 - A class inherited from the generic EncryptedInteger class, ready for storing a 32-bit integer (int).
 * EncryptedInt64 - A class inherited from the generic EncryptedInteger class, ready for storing a 64-bit integer (long).
-
 
 ## Encrypted Int class
 
