@@ -7,7 +7,7 @@ Make sure you have these classes:
 
 Lets say you want to create variable for a score inside a video game.
 With a simple program like CheatEngine and many more, anyone can edit the value of this variable.
-This is when you want to use the eint struct. Make sure you also import the "EncryptionTools" class.
+This is when you want to use the "eint" struct. Make sure you also import the "EncryptionTools" class.
 You also have another variation of this struct called "elong", it's the same thing but for storing a 64-bit integer.
 
 * Example of normal int
