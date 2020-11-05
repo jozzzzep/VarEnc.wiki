@@ -1,14 +1,18 @@
 ## Setup
 Make sure you have these classes:
 * EncryptionTools - Not a class you should use. But it is a requirement to have it if you want to use the Encrypted Integers.
-* EncryptedIntegers - Some classes depend on it.
-
-## eint/elong Structure
 
 Lets say you want to create variable for a score inside a video game.
 With a simple program like CheatEngine and many more, anyone can edit the value of this variable.
-This is when you want to use the "eint" struct. Make sure you also import the "EncryptionTools" class.
-You also have another variation of this struct called "elong", it's the same thing but for storing a 64-bit integer.
+This is when you want to use an EncryptedInteger.
+
+## Which type to use?
+
+* EncInt - The EncryptedInteger struct. Every time you change it's value, the random numbers that effect it's value change too.
+* EncLong - The same thing as the class above, but for a 64-bit integer (a long).
+* EncryptedInt - The EncryptedInteger class. The random numbers that effect the saved value need to be changed manually.
+
+## EncInt/EncLong Structure example
 
 * Example of normal int
 ```csharp
@@ -24,13 +28,13 @@ score = 13;
 // Changing
 score += 1;
 ```
-* Example of eint (Encrypted Int):
+* Example of EncInt (Encrypted Int):
 ```csharp
 // Creating
-eint score;
+EncInt score;
 
 // Creating and assigning
-eint score = 6;
+EncInt score = 6;
 
 // Assigning
 score = 13;
@@ -38,23 +42,8 @@ score = 13;
 // Changing
 score += 1;
 ```
+## Encrypted Int class examples:
 
-## If you want to use it as a class, which class to use?
-These are all the Encrypted Integer classes:
-* EncryptedInt - The classic EncryptedInt class. Simple and most recommended.
-
-* EncryptedInteger<> - A generic EncryptedInt class that can store all type of integers (sbyte, short, int, long)
-
-* EncryptedInt08 - A class inherited from the generic EncryptedInteger class, ready for storing an 8-bit integer (sbyte).
-* EncryptedInt16 - A class inherited from the generic EncryptedInteger class, ready for storing a 16-bit integer (short).
-* EncryptedInt32 - A class inherited from the generic EncryptedInteger class, ready for storing a 32-bit integer (int).
-* EncryptedInt64 - A class inherited from the generic EncryptedInteger class, ready for storing a 64-bit integer (long).
-
-## Encrypted Int class
-
-Lets say you want to create variable for a score inside a video game.
-With a simple program like CheatEngine and many more, anyone can edit the value of this variable.
-This is when you want to use the EncryptedInt class. Make sure you also import the "EncryptionTools" class.
 * Example of normal int
 ```csharp
 // Creating
