@@ -11,7 +11,7 @@ This is when you want to use the "eint" struct. Make sure you also import the "E
 You also have another variation of this struct called "elong", it's the same thing but for storing a 64-bit integer.
 
 * Example of normal int
-```
+```csharp
 // Creating
 int score;
 
@@ -25,7 +25,7 @@ score = 13;
 score += 1;
 ```
 * Example of eint (Encrypted Int):
-```
+```csharp
 // Creating
 eint score;
 
@@ -56,7 +56,7 @@ Lets say you want to create variable for a score inside a video game.
 With a simple program like CheatEngine and many more, anyone can edit the value of this variable.
 This is when you want to use the EncryptedInt class. Make sure you also import the "EncryptionTools" class.
 * Example of normal int
-```
+```csharp
 // Creating
 int score;
 
@@ -70,7 +70,7 @@ score = 13;
 score += 1;
 ```
 * Example of encrypted int:
-```
+```csharp
 // Creating:
 EncryptedInt score = new EncryptedInt();
 
@@ -86,11 +86,11 @@ score.Value += 1;
 * With the "Value" Property of the EncryptedInt class, you can edit and get the decrypted value of the int. ^
 * Another thing you can do, is to change the encryption keys that effect the encrypted value of your int.
 You can do it by simply using the method ResetEncryptionKeys(). It'll change the keys but will keep the stored int.
-```
+```csharp
 score.ResetEncryptionKeys();
 ```
 * It is less efficient, but you can also do the same thing by assignig the the EncryptedInt you have to a new one with the same stored value,
 because everytime an enrypted int is created, a new encryption keys are generated.
-```
+```csharp
 score = new EncryptedInt(score.Value);
 ```
