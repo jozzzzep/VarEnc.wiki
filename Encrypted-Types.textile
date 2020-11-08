@@ -15,6 +15,8 @@ h2. Which type to use?
 * EncDecimal - The same thing as the struct above, but for a Decimal.
 * EncString - An EncType class for a string type, that uses a XOR bitwise encryption.
 
+You can find the EncTypes library "here":https://github.com/JosepeDev/Variable-Encryption/tree/main/EncTypes.
+
 h2. Examples
 
 h4. Creating and assigning
@@ -34,6 +36,6 @@ string normalString = "That's a text";
 EncString encryptedString = "That's a text";
 ```
 
-h4. They will work the same as their normal type. Even with Incrementing/Decrementing/Multiplying/Dividing.
+h4. They will work the same as their normal type. Even with Incrementing/Decrementing/Multiplying/Dividing/Comparing.
 But in the background it is encrypted. Without you worrying about encryption or decryption, you work with your variables just the same.
 You can also combine and/or compare an EncType with its normal type and vice versa.
