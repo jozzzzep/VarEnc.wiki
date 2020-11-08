@@ -1,7 +1,5 @@
 h1. Welcome to the Simple Encryption Tools wiki!
 
-h4. - "Examples & Tutorial":https://github.com/JosepeDev/Variable-Encryption/wiki/Examples-&-Tutorial
-
 h4. - "EncTypes":https://github.com/JosepeDev/Variable-Encryption/wiki/Encrypted-Types (Encrypted Types) 
  
 A group of classes and structures for storing values while efficiently keeping it encrypted in the memory.
