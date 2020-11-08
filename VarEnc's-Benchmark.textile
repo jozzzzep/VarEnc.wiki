@@ -1,0 +1,22 @@
+h1. Introduction
+
+The VarEnc repo contains a benchmark to test the efficiency of it's types.
+When it's running, the application will perform two benchmarks on the types you chose.
+Each benchmark contains a certain amount tests, and in each test the application will change a value of certain variable-type a certain amount of time.
+
+h4. What you'll have to choose?
+* A first type
+* A second type
+* Amount of tests
+* How many changes to make in the variable
+
+At first you'll have to choose the first type you want to speedtest.
+After that, choose the other version of the type you chose before (int = EncInt, double = EncDouble, etc).
+Now choose the amount of tests to perform in the benchmarks, then how many changes to make in the variable each test and you're done.
+After each benchmark the average-timespan it took for all the tests to finish will be printed.
+When both of the benchmarks are done, you can press Enter (or any key) and it'll take you back to the main menu.
+
+h3. Files
+
+You can also build the benchmark executable yourself with the Solution contained "here":https://github.com/JosepeDev/Variable-Encryption/tree/main/Benchmark/BenchmarkSolution/Variable-Encryption
+And you can also lunch the built version from "here":https://github.com/JosepeDev/Variable-Encryption/tree/main/Benchmark
