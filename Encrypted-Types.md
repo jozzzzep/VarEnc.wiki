@@ -6,7 +6,7 @@ This is when you want to use an EncType. Eech type does not depend on the other.
 
 ## Which type to use?
 
-* EncInt - The EncryptedInteger struct. Every time you change it's value, the random numbers that effect it's value change too.
+* EncInt - For storing an int. Every time you change it's value, the random numbers that effect it's value change too.
 * EncLong - The same thing as the struct above, but for a 64-bit integer (a long).
 * EncFloat - The same thing as the struct above, but for a Single (float).
 * EncDouble - The same thing as the struct above, but for a Double.
