@@ -1,18 +1,17 @@
 h1. Introduction
 
-The VarEnc repo contains a benchmark to test the efficiency of it's types.
-When it's running, the application will perform two benchmarks on the types you chose.
-Each benchmark contains a certain amount tests, and in each test the application will change a value of certain variable-type a certain amount of time.
+The VarEnc repo contains a benchmark to test the efficiency of its types.
+When it's running, the application will perform a certain amount of tests on the types you chose.
+Each benchmark contains a certain amount of tests, and in each test, the application will change the value of a certain variable-type a certain amount of time.
 
 h4. What you'll have to choose?
-* A first type
-* A second type
+* A benchmark
 * Amount of tests
 * How many changes to make in the variable
 
-At first you'll have to choose the first type you want to speedtest.
+At first, you'll have to choose the first type you want to speed test.
 After that, choose the other version of the type you chose before (int = EncInt, double = EncDouble, etc).
-Now choose the amount of tests to perform in the benchmarks, then how many changes to make in the variable each test and you're done.
+Now choose the number of tests to perform in the benchmarks, then how many changes to make in the variable each test and you're done.
 After each benchmark the average-timespan it took for all the tests to finish will be printed.
 When both of the benchmarks are done, you can press Enter (or any key) and it'll take you back to the main menu.
 
