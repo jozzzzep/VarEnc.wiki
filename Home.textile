@@ -1,4 +1,4 @@
-h1. Welcome to the Variable-Encryption wiki!
+!https://i.imgur.com/sw9UUkF.png!
 
 h4.  "EncTypes":https://github.com/JosepeDev/Variable-Encryption/wiki/Encrypted-Types (Encrypted Types) 
  
