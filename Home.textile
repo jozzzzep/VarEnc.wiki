@@ -1,4 +1,4 @@
-h1. Welcome to the Simple Encryption Tools wiki!
+h1. Welcome to the Variable-Encryption wiki!
 
 h4.  "EncTypes":https://github.com/JosepeDev/Variable-Encryption/wiki/Encrypted-Types (Encrypted Types) 
  
