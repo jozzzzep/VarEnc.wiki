@@ -1,21 +1,18 @@
 h1. Introduction
 
-The VarEnc repo contains a benchmark to test the efficiency of its types.
+The VarEnc repo contains a benchmark console application to test the efficiency of its types.
 When it's running, the application will perform a certain amount of tests on the types you chose.
-Each benchmark contains a certain amount of tests, and in each test, the application will change the value of a certain variable-type a certain amount of time.
+In each test, the application will change the value of a certain variable-type a certain amount of time.
 
 h4. What you'll have to choose?
-* A benchmark
-* Amount of tests
-* How many changes to make in the variable
+* Types to compare (EncInt vs int, EncDouble vs double, etc)
+* How long you want the benchmark to be
+* A benchmark preset
 
-At first, you'll have to choose the first type you want to speed test.
-After that, choose the other version of the type you chose before (int = EncInt, double = EncDouble, etc).
-Now choose the number of tests to perform in the benchmarks, then how many changes to make in the variable each test and you're done.
-After each benchmark the average-timespan it took for all the tests to finish will be printed.
-When both of the benchmarks are done, you can press Enter (or any key) and it'll take you back to the main menu.
+At first, you'll have to choose the types you want to compare.
+Then how long you want the benchmark to be (Fast, Normal, Long, etc), and after that choose a benchmark preset.
+After the benchmark is finished, the results will be printed. From there you can press Enter (or any key) and it'll take you back to the main menu.
 
 h3. Files
 
-You can also build the benchmark executable yourself with the Solution contained "here":https://github.com/JosepeDev/Variable-Encryption/tree/main/Benchmark/BenchmarkSolution/Variable-Encryption
-And you can also lunch the built version from "here":https://github.com/JosepeDev/Variable-Encryption/tree/main/Benchmark
+And you can lunch the benchmark executable from "here":https://github.com/JosepeDev/Variable-Encryption/tree/main/Benchmark
