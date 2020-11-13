@@ -1,4 +1,4 @@
-h1. Introduction
+!https://i.imgur.com/ZiTbLZv.png!
 
 The VarEnc repo contains a benchmark console application to test the efficiency of its types.
 When it's running, the application will perform a certain amount of tests on the types you chose.
