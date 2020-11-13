@@ -1,3 +1,5 @@
+!https://i.imgur.com/rIKRq3i.png!
+
 h4. A group of classes and structures for storing values while efficiently keeping it encrypted in the memory.
 In memory, they are saved as a "weird" value that is affected by random values (encryption keys).
 You can find all the EncTypes in "this":https://github.com/JosepeDev/Variable-Encryption/tree/main/EncTypes folder. You can also use the "benchmark":https://github.com/JosepeDev/Variable-Encryption/wiki/VarEnc's-Benchmark executable file, to speed test each type.
